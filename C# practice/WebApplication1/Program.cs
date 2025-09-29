@@ -1,0 +1,10 @@
+using System;
+
+namespace Hello_World {
+    class MainClasss {
+        public static void Main(string[] args) {
+            Console.WriteLine("Hello World");
+            Console.ReadKey();
+        }
+    }
+}
